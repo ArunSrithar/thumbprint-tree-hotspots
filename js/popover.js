@@ -51,7 +51,7 @@ function showPopover(hotspot, message, author) {
   messageElement.textContent = message;
   authorElement.textContent = `— ${author}`;
 
-  // Position popover above hotspot
+  // Position popover using viewport coordinates (popover is position: fixed)
   const rect = hotspot.getBoundingClientRect();
   const viewportWidth = window.innerWidth;
 

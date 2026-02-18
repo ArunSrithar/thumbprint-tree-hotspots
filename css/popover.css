@@ -9,7 +9,7 @@
 
 /* ===== CHAT BUBBLE POPOVER STYLING ===== */
 .popover {
-  position: absolute;
+  position: fixed;
   background: var(--bubble-bg);
   border-radius: 12px;
   padding: 16px;
