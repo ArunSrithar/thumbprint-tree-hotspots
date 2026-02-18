@@ -9,24 +9,32 @@
 
 /* Tablet */
 @media (max-width: 1024px) {
-  .hotspot {
-    width: 18px;
-    height: 18px;
-  }
-
-  .hotspot::before {
-    font-size: 14px;
-  }
-
-  .hotspot.heart-1::after,
-  .hotspot.heart-2::after,
-  .hotspot.heart-3::after {
-    font-size: 18px;
+  :root {
+    --hotspot-size: 30px;
+    --hotspot-font-size: 24px;
+    --hotspot-glow-size: 30px;
   }
 }
 
 /* Mobile - height fill with horizontal scroll */
 @media (max-width: 768px) {
+  :root {
+    --hotspot-size: 26px;
+    --hotspot-font-size: 20px;
+    --hotspot-glow-size: 26px;
+    --header-top: 10px;
+    --header-left: 10px;
+    --header-padding-y: 8px;
+    --header-padding-x: 14px;
+    --header-title-font-size: 14px;
+    --header-subtitle-font-size: 11px;
+    --popover-max-width: 220px;
+    --popover-min-width: 160px;
+    --popover-padding: 12px;
+    --popover-message-font-size: 12px;
+    --popover-author-font-size: 11px;
+  }
+
   html {
     overflow-x: auto;
     overflow-y: hidden;
@@ -57,119 +65,40 @@
   .popover {
     position: fixed;
   }
-
-  .page-header {
-    top: 10px;
-    left: 10px;
-    padding: 8px 14px;
-  }
-
-  .page-title {
-    font-size: 14px;
-  }
-
-  .page-subtitle {
-    font-size: 11px;
-  }
-
-  .hotspot {
-    width: 16px;
-    height: 16px;
-  }
-
-  .hotspot::before {
-    font-size: 12px;
-  }
-
-  .hotspot.heart-1::after,
-  .hotspot.heart-2::after,
-  .hotspot.heart-3::after {
-    font-size: 16px;
-  }
-
-  .popover {
-    max-width: 220px;
-    min-width: 160px;
-    padding: 12px;
-  }
-
-  .popover-message {
-    font-size: 12px;
-  }
-
-  .popover-author {
-    font-size: 11px;
-  }
 }
 
 /* Short viewport (landscape phones) */
 @media (max-height: 500px) {
-  .page-header {
-    top: 6px;
-    left: 8px;
-    padding: 4px 10px;
-  }
-
-  .page-title {
-    font-size: 12px;
-  }
-
-  .page-subtitle {
-    font-size: 10px;
-  }
-
-  .hotspot {
-    width: 16px;
-    height: 16px;
-  }
-
-  .hotspot::before {
-    font-size: 12px;
-  }
-
-  .popover {
-    max-width: 200px;
-    min-width: 140px;
-    padding: 10px;
+  :root {
+    --hotspot-size: 26px;
+    --hotspot-font-size: 20px;
+    --header-top: 6px;
+    --header-left: 8px;
+    --header-padding-y: 4px;
+    --header-padding-x: 10px;
+    --header-title-font-size: 12px;
+    --header-subtitle-font-size: 10px;
+    --popover-max-width: 200px;
+    --popover-min-width: 140px;
+    --popover-padding: 10px;
   }
 }
 
 /* Small mobile - height fill with horizontal scroll */
 @media (max-width: 480px) {
-  .page-header {
-    top: 8px;
-    left: 8px;
-    padding: 6px 10px;
-  }
-
-  .page-title {
-    font-size: 12px;
-  }
-
-  .page-subtitle {
-    font-size: 10px;
-  }
-
-  .hotspot {
-    width: 14px;
-    height: 14px;
-  }
-
-  .hotspot::before {
-    font-size: 10px;
-  }
-
-  .popover {
-    max-width: 180px;
-    min-width: 140px;
-    padding: 10px;
-  }
-
-  .popover-message {
-    font-size: 11px;
-  }
-
-  .popover-author {
-    font-size: 10px;
+  :root {
+    --hotspot-size: 22px;
+    --hotspot-font-size: 16px;
+    --header-top: 8px;
+    --header-left: 8px;
+    --header-padding-y: 6px;
+    --header-padding-x: 10px;
+    --header-title-font-size: 12px;
+    --header-subtitle-font-size: 10px;
+    --popover-max-width: 180px;
+    --popover-min-width: 140px;
+    --popover-padding: 10px;
+    --popover-message-font-size: 11px;
+    --popover-author-font-size: 10px;
   }
 }

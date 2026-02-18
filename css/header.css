@@ -8,23 +8,23 @@
 /* ===== PAGE HEADER STYLING ===== */
 .page-header {
   position: absolute;
-  top: 20px;
-  left: 20px;
-  background: rgba(255, 255, 255, 0.9);
-  padding: 12px 20px;
-  border-radius: 8px;
-  backdrop-filter: blur(10px);
+  top: var(--header-top);
+  left: var(--header-left);
+  background: var(--header-bg);
+  padding: var(--header-padding-y) var(--header-padding-x);
+  border-radius: var(--header-border-radius);
+  backdrop-filter: blur(var(--header-blur));
   z-index: 15;
 }
 
 .page-title {
-  font-size: 18px;
+  font-size: var(--header-title-font-size);
   font-weight: 600;
   color: var(--text-primary);
   margin-bottom: 4px;
 }
 
 .page-subtitle {
-  font-size: 14px;
+  font-size: var(--header-subtitle-font-size);
   color: var(--text-secondary);
 }

@@ -11,19 +11,19 @@
 .popover {
   position: fixed;
   background: var(--bubble-bg);
-  border-radius: 12px;
-  padding: 16px;
+  border-radius: var(--popover-border-radius);
+  padding: var(--popover-padding);
   box-shadow: 0 8px 32px var(--bubble-shadow);
   opacity: 0;
   visibility: hidden;
   transform: translateX(-50%) translateY(10px);
   transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
   z-index: 100;
-  max-width: 280px;
-  min-width: 200px;
+  max-width: var(--popover-max-width);
+  min-width: var(--popover-min-width);
   pointer-events: none;
-  border: 1px solid rgba(0, 0, 0, 0.05);
-  backdrop-filter: blur(10px);
+  border: 1px solid var(--popover-border-color);
+  backdrop-filter: blur(var(--popover-blur));
 }
 
 .popover.show {
@@ -43,15 +43,15 @@
   transform: translateX(-50%);
   width: 0;
   height: 0;
-  border-left: 8px solid transparent;
-  border-right: 8px solid transparent;
-  border-top: 8px solid var(--bubble-bg);
+  border-left: var(--popover-arrow-size) solid transparent;
+  border-right: var(--popover-arrow-size) solid transparent;
+  border-top: var(--popover-arrow-size) solid var(--bubble-bg);
   border-style: solid;
 }
 
 /* ===== POPOVER CONTENT STYLING ===== */
 .popover-message {
-  font-size: 14px;
+  font-size: var(--popover-message-font-size);
   line-height: 1.4;
   color: var(--text-primary);
   margin-bottom: 8px;
@@ -59,7 +59,7 @@
 }
 
 .popover-author {
-  font-size: 12px;
+  font-size: var(--popover-author-font-size);
   color: var(--text-secondary);
   font-weight: 400;
   text-align: right;

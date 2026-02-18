@@ -9,8 +9,8 @@
 /* ===== INTERACTIVE HOTSPOT STYLING ===== */
 .hotspot {
   position: absolute;
-  width: 20px;
-  height: 20px;
+  width: var(--hotspot-size);
+  height: var(--hotspot-size);
   cursor: pointer;
   transform: translate(-50%, -50%);
   z-index: 10;
@@ -23,45 +23,45 @@
 
 .hotspot::before {
   content: "♥";
-  font-size: 16px;
+  font-size: var(--hotspot-font-size);
   transition: all var(--transition-duration) ease-in-out;
 }
 
 /* Heart Color Variants */
 .hotspot.heart-1::before {
   color: var(--heart-color-1);
-  text-shadow: 0 0 8px var(--heart-glow-1);
+  text-shadow: 0 0 var(--hotspot-glow-blur) var(--heart-glow-1);
   animation: heart-pulse-1 var(--animation-duration) infinite ease-in-out;
 }
 
 .hotspot.heart-2::before {
   color: var(--heart-color-2);
-  text-shadow: 0 0 8px var(--heart-glow-2);
+  text-shadow: 0 0 var(--hotspot-glow-blur) var(--heart-glow-2);
   animation: heart-pulse-2 var(--animation-duration) infinite ease-in-out;
 }
 
 .hotspot.heart-3::before {
   color: var(--heart-color-3);
-  text-shadow: 0 0 8px var(--heart-glow-3);
+  text-shadow: 0 0 var(--hotspot-glow-blur) var(--heart-glow-3);
   animation: heart-pulse-3 var(--animation-duration) infinite ease-in-out;
 }
 
 .hotspot.heart-1:hover::before {
   color: var(--heart-hover-1);
-  zoom: 1.5;
-  text-shadow: 0 0 15px var(--heart-glow-intense-1);
+  zoom: var(--hotspot-hover-scale);
+  text-shadow: 0 0 var(--hotspot-glow-blur-intense) var(--heart-glow-intense-1);
 }
 
 .hotspot.heart-2:hover::before {
   color: var(--heart-hover-2);
-  zoom: 1.5;
-  text-shadow: 0 0 15px var(--heart-glow-intense-2);
+  zoom: var(--hotspot-hover-scale);
+  text-shadow: 0 0 var(--hotspot-glow-blur-intense) var(--heart-glow-intense-2);
 }
 
 .hotspot.heart-3:hover::before {
   color: var(--heart-hover-3);
-  zoom: 1.5;
-  text-shadow: 0 0 15px var(--heart-glow-intense-3);
+  zoom: var(--hotspot-hover-scale);
+  text-shadow: 0 0 var(--hotspot-glow-blur-intense) var(--heart-glow-intense-3);
 }
 
 .hotspot:focus {
@@ -73,30 +73,30 @@
 .hotspot.heart-1::after {
   content: "♡";
   position: absolute;
-  font-size: 20px;
+  font-size: var(--hotspot-glow-size);
   color: var(--heart-color-1);
   opacity: var(--heart-shadow-opacity);
-  animation: heart-shadow-1 2.5s infinite ease-in-out;
+  animation: heart-shadow-1 var(--hotspot-shadow-anim-duration) infinite ease-in-out;
   z-index: -1;
 }
 
 .hotspot.heart-2::after {
   content: "♡";
   position: absolute;
-  font-size: 20px;
+  font-size: var(--hotspot-glow-size);
   color: var(--heart-color-2);
   opacity: var(--heart-shadow-opacity);
-  animation: heart-shadow-2 2.5s infinite ease-in-out;
+  animation: heart-shadow-2 var(--hotspot-shadow-anim-duration) infinite ease-in-out;
   z-index: -1;
 }
 
 .hotspot.heart-3::after {
   content: "♡";
   position: absolute;
-  font-size: 20px;
+  font-size: var(--hotspot-glow-size);
   color: var(--heart-color-3);
   opacity: var(--heart-shadow-opacity);
-  animation: heart-shadow-3 2.5s infinite ease-in-out;
+  animation: heart-shadow-3 var(--hotspot-shadow-anim-duration) infinite ease-in-out;
   z-index: -1;
 }
 
@@ -105,11 +105,11 @@
   0%,
   100% {
     transform: scale(1);
-    text-shadow: 0 0 8px var(--heart-glow-1);
+    text-shadow: 0 0 var(--hotspot-glow-blur) var(--heart-glow-1);
   }
   50% {
-    transform: scale(1.05);
-    text-shadow: 0 0 15px var(--heart-glow-intense-1);
+    transform: scale(var(--hotspot-pulse-scale));
+    text-shadow: 0 0 var(--hotspot-glow-blur-intense) var(--heart-glow-intense-1);
   }
 }
 
@@ -117,11 +117,11 @@
   0%,
   100% {
     transform: scale(1);
-    text-shadow: 0 0 8px var(--heart-glow-2);
+    text-shadow: 0 0 var(--hotspot-glow-blur) var(--heart-glow-2);
   }
   50% {
-    transform: scale(1.05);
-    text-shadow: 0 0 15px var(--heart-glow-intense-2);
+    transform: scale(var(--hotspot-pulse-scale));
+    text-shadow: 0 0 var(--hotspot-glow-blur-intense) var(--heart-glow-intense-2);
   }
 }
 
@@ -129,11 +129,11 @@
   0%,
   100% {
     transform: scale(1);
-    text-shadow: 0 0 8px var(--heart-glow-3);
+    text-shadow: 0 0 var(--hotspot-glow-blur) var(--heart-glow-3);
   }
   50% {
-    transform: scale(1.05);
-    text-shadow: 0 0 15px var(--heart-glow-intense-3);
+    transform: scale(var(--hotspot-pulse-scale));
+    text-shadow: 0 0 var(--hotspot-glow-blur-intense) var(--heart-glow-intense-3);
   }
 }
 
@@ -144,8 +144,8 @@
     opacity: var(--heart-shadow-opacity);
   }
   50% {
-    transform: scale(1.5);
-    opacity: 0.1;
+    transform: scale(var(--hotspot-shadow-scale));
+    opacity: var(--hotspot-shadow-fade-opacity);
   }
 }
 
@@ -156,8 +156,8 @@
     opacity: var(--heart-shadow-opacity);
   }
   50% {
-    transform: scale(1.5);
-    opacity: 0.1;
+    transform: scale(var(--hotspot-shadow-scale));
+    opacity: var(--hotspot-shadow-fade-opacity);
   }
 }
 
@@ -168,8 +168,8 @@
     opacity: var(--heart-shadow-opacity);
   }
   50% {
-    transform: scale(1.5);
-    opacity: 0.1;
+    transform: scale(var(--hotspot-shadow-scale));
+    opacity: var(--hotspot-shadow-fade-opacity);
   }
 }
 
@@ -180,13 +180,13 @@
     animation: none;
   }
   .hotspot.heart-1::before {
-    text-shadow: 0 0 8px var(--heart-glow-1);
+    text-shadow: 0 0 var(--hotspot-glow-blur) var(--heart-glow-1);
   }
   .hotspot.heart-2::before {
-    text-shadow: 0 0 8px var(--heart-glow-2);
+    text-shadow: 0 0 var(--hotspot-glow-blur) var(--heart-glow-2);
   }
   .hotspot.heart-3::before {
-    text-shadow: 0 0 8px var(--heart-glow-3);
+    text-shadow: 0 0 var(--hotspot-glow-blur) var(--heart-glow-3);
   }
   .hotspot,
   .popover {

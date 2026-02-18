@@ -34,4 +34,43 @@
   /* Text Colors */
   --text-primary: rgb(0, 0, 0); /* Dark gray for main text */
   --text-secondary: rgba(60, 60, 67, 0.6); /* Light gray for secondary text */
+
+  /* Hotspot Sizing */
+  --hotspot-size: 36px;
+  --hotspot-font-size: 28px;
+  --hotspot-glow-size: 36px;
+
+  /* Hotspot Scales & Effects */
+  --hotspot-hover-scale: 1.5;
+  --hotspot-pulse-scale: 1.05;
+  --hotspot-shadow-scale: 1.5;
+  --hotspot-glow-blur: 8px;
+  --hotspot-glow-blur-intense: 15px;
+  --hotspot-shadow-anim-duration: 2.5s;
+  --hotspot-shadow-fade-opacity: 0.1;
+
+  /* Popover Sizing */
+  --popover-border-radius: 12px;
+  --popover-padding: 16px;
+  --popover-max-width: 280px;
+  --popover-min-width: 200px;
+  --popover-arrow-size: 8px;
+  --popover-message-font-size: 14px;
+  --popover-author-font-size: 12px;
+  --popover-blur: 10px;
+  --popover-border-color: rgba(0, 0, 0, 0.05);
+
+  /* Header Sizing */
+  --header-top: 20px;
+  --header-left: 20px;
+  --header-padding-y: 12px;
+  --header-padding-x: 20px;
+  --header-border-radius: 8px;
+  --header-blur: 10px;
+  --header-bg: rgba(255, 255, 255, 0.9);
+  --header-title-font-size: 18px;
+  --header-subtitle-font-size: 14px;
+
+  /* Layout */
+  --body-bg: #f8fafc;
 }
