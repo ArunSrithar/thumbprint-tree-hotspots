@@ -1,6 +1,6 @@
 # Interactive Hotspot Map 🎯
 
-A modern, responsive interactive image map featuring animated hotspot dots that display team member quotes in elegant chat bubble popovers.
+A modern, responsive interactive image map featuring animated heart hotspots that display team member quotes in elegant chat bubble popovers.
 
 ![Demo](https://img.shields.io/badge/Demo-Live-brightgreen) ![License](https://img.shields.io/badge/License-MIT-blue) ![Version](https://img.shields.io/badge/Version-1.0.0-orange)
 
@@ -10,7 +10,7 @@ A modern, responsive interactive image map featuring animated hotspot dots that 
 - **📱 Fully Responsive**: Works seamlessly across desktop, tablet, and mobile devices
 - **♿ Accessibility First**: Keyboard navigation, screen reader support, and reduced motion preferences
 - **🚀 Performance Optimized**: Lightweight vanilla JavaScript with efficient DOM management
-- **🎯 Interactive Hotspots**: 9 strategically placed animated dots with hover effects
+- **🎯 Interactive Hotspots**: 9 strategically placed animated hearts with hover effects
 - **💬 Smart Popovers**: Intelligent positioning that adapts to viewport edges
 - **📦 Modular Architecture**: Clean, maintainable code structure
 - **🌐 GitHub Pages Ready**: Optimized for easy deployment
@@ -100,8 +100,8 @@ Edit `css/variables.css`:
 
 ```css
 :root {
-  --hotspot-color: #your-color; /* Hotspot dot color */
-  --hotspot-hover: #your-hover-color; /* Hover state color */
+  --heart-color: #your-color; /* Heart hotspot color */
+  --heart-hover-color: #your-hover-color; /* Heart hover state color */
   --bubble-bg: #your-bg-color; /* Popover background */
   /* ... other variables */
 }
@@ -145,10 +145,10 @@ Edit `css/responsive.css` to adjust mobile behavior.
 
 ## 🎭 Animation Details
 
-The project features a sophisticated two-layer animation system:
+The project features a sophisticated heart animation system:
 
-1. **Inner Glow**: Subtle breathing effect with scale and shadow
-2. **Outer Ripple**: Expanding gradient circle that fades outward
+1. **Heart Pulse**: Gentle breathing effect with scale and glow
+2. **Shadow Effect**: Background heart outline that creates depth
 
 Both animations are performance-optimized using `transform` properties and respect user motion preferences.
 

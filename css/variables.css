@@ -10,10 +10,22 @@
 
 /* ===== CSS CUSTOM PROPERTIES (THEME CONFIGURATION) ===== */
 :root {
-  /* Hotspot Colors */
-  --hotspot-color: #ffb3d9; /* Romantic pale pink for hotspot hearts */
-  --hotspot-hover: #ff99cc; /* Slightly deeper pink for hover state */
-  /* Romantic pink color palette for heart-shaped hotspots */
+  /* Heart Hotspot Colors - Three Random Variants */
+  --heart-color-1: #ed4b82;
+  --heart-color-2: #f178a1;
+  --heart-color-3: #ef6292;
+  --heart-hover-1: #e81e63;
+  --heart-hover-2: #ea3473;
+  --heart-hover-3: #ed4b82;
+  --heart-glow-1: rgba(234, 52, 115, 0.4);
+  --heart-glow-2: rgba(239, 98, 146, 0.4);
+  --heart-glow-3: rgba(239, 98, 146, 0.4);
+  --heart-glow-intense-1: rgba(196, 34, 96, 0.8);
+  --heart-glow-intense-2: rgba(212, 74, 122, 0.8);
+  --heart-glow-intense-3: rgba(237, 75, 130, 0.8);
+  --heart-shadow-opacity: 0.3;
+  --animation-duration: 1.2s;
+  --transition-duration: 0.3s;
 
   /* Chat Bubble Colors */
   --bubble-bg: #ffffff; /* White background for popovers */

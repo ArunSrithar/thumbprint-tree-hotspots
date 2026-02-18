@@ -35,9 +35,16 @@ function createHotspots() {
     return;
   }
 
-  hotspotsData.forEach((hotspot) => {
+  // Random heart color assignment from 3 variants
+  const heartColors = ["heart-1", "heart-2", "heart-3"];
+  const colorPool = hotspotsData.map(
+    () => heartColors[Math.floor(Math.random() * heartColors.length)],
+  );
+
+  hotspotsData.forEach((hotspot, index) => {
     const hotspotElement = document.createElement("div");
-    hotspotElement.className = "hotspot";
+
+    hotspotElement.className = `hotspot ${colorPool[index]}`;
     hotspotElement.id = `hotspot-${hotspot.id}`;
     hotspotElement.setAttribute("role", "button");
     hotspotElement.setAttribute("tabindex", "0");
