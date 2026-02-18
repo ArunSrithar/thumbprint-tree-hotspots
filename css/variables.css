@@ -11,9 +11,9 @@
 /* ===== CSS CUSTOM PROPERTIES (THEME CONFIGURATION) ===== */
 :root {
   /* Hotspot Colors */
-  --hotspot-color: #ff2d55; /* Primary blue for hotspot dots */
-  --hotspot-hover: #ff453a; /* Darker blue for hover state */
-  /* Colors: (2563eb, 1d4ed8), (0a84ff, 0091ff), (ff2d55, ff375f), (ff3b30, ff453a) */
+  --hotspot-color: #ffb3d9; /* Romantic pale pink for hotspot hearts */
+  --hotspot-hover: #ff99cc; /* Slightly deeper pink for hover state */
+  /* Romantic pink color palette for heart-shaped hotspots */
 
   /* Chat Bubble Colors */
   --bubble-bg: #ffffff; /* White background for popovers */
