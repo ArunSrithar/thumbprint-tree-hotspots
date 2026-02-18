@@ -1,0 +1,25 @@
+/**
+ * CSS Custom Properties (Theme Configuration)
+ * 
+ * @description Central theme variables for color scheme and styling
+ * @author Development Team
+ * 
+ * Modify these values to change the overall color scheme and styling.
+ * All colors use these central variables for consistency.
+ */
+
+/* ===== CSS CUSTOM PROPERTIES (THEME CONFIGURATION) ===== */
+:root {
+  /* Hotspot Colors */
+  --hotspot-color: #ff2d55; /* Primary blue for hotspot dots */
+  --hotspot-hover: #ff453a; /* Darker blue for hover state */
+  /* Colors: (2563eb, 1d4ed8), (0a84ff, 0091ff), (ff2d55, ff375f), (ff3b30, ff453a) */
+
+  /* Chat Bubble Colors */
+  --bubble-bg: #ffffff; /* White background for popovers */
+  --bubble-shadow: rgba(0, 0, 0, 0.15); /* Subtle shadow for depth */
+
+  /* Text Colors */
+  --text-primary: rgb(0, 0, 0); /* Dark gray for main text */
+  --text-secondary: rgba(60, 60, 67, 0.6); /* Light gray for secondary text */
+}

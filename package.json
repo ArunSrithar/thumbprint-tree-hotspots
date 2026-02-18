@@ -1,0 +1,40 @@
+{
+  "name": "interactive-hotspot-map",
+  "version": "1.0.0",
+  "description": "A modern, responsive interactive image map featuring animated hotspot dots with team member quotes",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "npx serve .",
+    "dev": "npx live-server ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/interactive-hotspot-map.git"
+  },
+  "keywords": [
+    "interactive",
+    "hotspot",
+    "animation",
+    "responsive",
+    "accessibility",
+    "vanilla-js",
+    "css-animations",
+    "github-pages"
+  ],
+  "author": "Development Team",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/yourusername/interactive-hotspot-map/issues"
+  },
+  "homepage": "https://yourusername.github.io/interactive-hotspot-map/",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "not ie <= 11"
+  ]
+}

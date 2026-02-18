@@ -1,0 +1,33 @@
+/**
+ * Responsive Design Adaptations
+ * 
+ * @description Adjusts sizing and behavior for mobile devices
+ * @author Development Team
+ */
+
+/* ===== RESPONSIVE DESIGN ADAPTATIONS ===== */
+@media (max-width: 768px) {
+  .background-container {
+    background-attachment: scroll;
+  }
+
+  .hotspot {
+    width: 20px;
+    height: 20px;
+  }
+
+  .hotspot::before,
+  .hotspot::after {
+    top: -12px;
+    left: -12px;
+    width: 44px;
+    height: 44px;
+  }
+
+  .popover {
+    max-width: 240px;
+    min-width: 180px;
+    padding: 14px;
+    font-size: 13px;
+  }
+}
