@@ -303,7 +303,7 @@ const hotspotsData = [
     id: 40,
     position: { top: "35.22%", left: "66.56%" },
     message: "Congratulations on your perfect match! So happy for you both.",
-    author: "Cricket Team Buddies",
+    author: "Malini R",
   },
   {
     id: 41,
